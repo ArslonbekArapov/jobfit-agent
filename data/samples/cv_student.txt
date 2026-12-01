@@ -1,0 +1,22 @@
+Alex Kim
+AI Engineering student | alex.kim@example.com | github.com/alexkim-example
+
+Summary
+IT student focused on machine learning and backend engineering. Fluent English communication skills.
+
+Experience
+Machine Learning Intern, Data Lab (Mar 2025 - Aug 2025)
+- Trained gradient boosting and PyTorch models to predict customer churn, improving recall from 0.61 to 0.74
+- Wrote SQL queries and pandas pipelines to clean 2M rows of transaction data
+- Added pytest unit tests and a GitHub Actions workflow to the team's training code
+
+Projects
+- Built a FastAPI service that serves a scikit-learn text classifier, packaged with Docker
+- Fine-tuned a BERT model with Hugging Face for Korean news topic classification (macro-F1 0.86)
+- Built a Flask web app for a university club (Jan 2024 - Jun 2024)
+
+Skills
+Python, PyTorch, scikit-learn, pandas, NumPy, SQL, FastAPI, Docker, Git, Linux, cross-validation
+
+Education
+B.Sc. Information Technology, Example University (2022 - 2027)

@@ -1,0 +1,10 @@
+Frontend Developer
+Company: Pixelmint Studio
+Responsibilities
+- Build responsive web apps with React and TypeScript
+Requirements
+- 2+ years of experience in frontend development
+- React, TypeScript, JavaScript, HTML, CSS
+- Testing with Jest
+Nice to have
+- Next.js, GraphQL, Tailwind

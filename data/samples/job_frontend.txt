@@ -1,0 +1,15 @@
+Senior Frontend Engineer
+Company: Brightpixel
+
+Responsibilities
+- Lead development of our React and TypeScript design system
+- Work with designers on accessible HTML/CSS components
+
+Requirements
+- 5+ years of professional experience building web applications
+- Expert in React, TypeScript and JavaScript
+- Experience with GraphQL and Node.js
+- Jest unit testing
+
+Nice to have
+- Next.js, Vue

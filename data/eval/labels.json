@@ -1,0 +1,642 @@
+[
+ {
+  "job": "ml",
+  "cv": "ml_senior",
+  "label": 2
+ },
+ {
+  "job": "nlp",
+  "cv": "ml_senior",
+  "label": 1
+ },
+ {
+  "job": "cv",
+  "cv": "ml_senior",
+  "label": 1
+ },
+ {
+  "job": "data",
+  "cv": "ml_senior",
+  "label": 1
+ },
+ {
+  "job": "backend",
+  "cv": "ml_senior",
+  "label": 0
+ },
+ {
+  "job": "frontend",
+  "cv": "ml_senior",
+  "label": 0
+ },
+ {
+  "job": "devops",
+  "cv": "ml_senior",
+  "label": 0
+ },
+ {
+  "job": "mobile",
+  "cv": "ml_senior",
+  "label": 0
+ },
+ {
+  "job": "ml",
+  "cv": "ml_junior",
+  "label": 2
+ },
+ {
+  "job": "nlp",
+  "cv": "ml_junior",
+  "label": 1
+ },
+ {
+  "job": "cv",
+  "cv": "ml_junior",
+  "label": 1
+ },
+ {
+  "job": "data",
+  "cv": "ml_junior",
+  "label": 1
+ },
+ {
+  "job": "backend",
+  "cv": "ml_junior",
+  "label": 0
+ },
+ {
+  "job": "frontend",
+  "cv": "ml_junior",
+  "label": 0
+ },
+ {
+  "job": "devops",
+  "cv": "ml_junior",
+  "label": 0
+ },
+ {
+  "job": "mobile",
+  "cv": "ml_junior",
+  "label": 0
+ },
+ {
+  "job": "ml",
+  "cv": "nlp_senior",
+  "label": 1
+ },
+ {
+  "job": "nlp",
+  "cv": "nlp_senior",
+  "label": 2
+ },
+ {
+  "job": "cv",
+  "cv": "nlp_senior",
+  "label": 1
+ },
+ {
+  "job": "data",
+  "cv": "nlp_senior",
+  "label": 0
+ },
+ {
+  "job": "backend",
+  "cv": "nlp_senior",
+  "label": 0
+ },
+ {
+  "job": "frontend",
+  "cv": "nlp_senior",
+  "label": 0
+ },
+ {
+  "job": "devops",
+  "cv": "nlp_senior",
+  "label": 0
+ },
+ {
+  "job": "mobile",
+  "cv": "nlp_senior",
+  "label": 0
+ },
+ {
+  "job": "ml",
+  "cv": "nlp_junior",
+  "label": 1
+ },
+ {
+  "job": "nlp",
+  "cv": "nlp_junior",
+  "label": 2
+ },
+ {
+  "job": "cv",
+  "cv": "nlp_junior",
+  "label": 1
+ },
+ {
+  "job": "data",
+  "cv": "nlp_junior",
+  "label": 0
+ },
+ {
+  "job": "backend",
+  "cv": "nlp_junior",
+  "label": 0
+ },
+ {
+  "job": "frontend",
+  "cv": "nlp_junior",
+  "label": 0
+ },
+ {
+  "job": "devops",
+  "cv": "nlp_junior",
+  "label": 0
+ },
+ {
+  "job": "mobile",
+  "cv": "nlp_junior",
+  "label": 0
+ },
+ {
+  "job": "ml",
+  "cv": "cv_senior",
+  "label": 1
+ },
+ {
+  "job": "nlp",
+  "cv": "cv_senior",
+  "label": 1
+ },
+ {
+  "job": "cv",
+  "cv": "cv_senior",
+  "label": 2
+ },
+ {
+  "job": "data",
+  "cv": "cv_senior",
+  "label": 0
+ },
+ {
+  "job": "backend",
+  "cv": "cv_senior",
+  "label": 0
+ },
+ {
+  "job": "frontend",
+  "cv": "cv_senior",
+  "label": 0
+ },
+ {
+  "job": "devops",
+  "cv": "cv_senior",
+  "label": 0
+ },
+ {
+  "job": "mobile",
+  "cv": "cv_senior",
+  "label": 0
+ },
+ {
+  "job": "ml",
+  "cv": "cv_junior",
+  "label": 1
+ },
+ {
+  "job": "nlp",
+  "cv": "cv_junior",
+  "label": 1
+ },
+ {
+  "job": "cv",
+  "cv": "cv_junior",
+  "label": 2
+ },
+ {
+  "job": "data",
+  "cv": "cv_junior",
+  "label": 0
+ },
+ {
+  "job": "backend",
+  "cv": "cv_junior",
+  "label": 0
+ },
+ {
+  "job": "frontend",
+  "cv": "cv_junior",
+  "label": 0
+ },
+ {
+  "job": "devops",
+  "cv": "cv_junior",
+  "label": 0
+ },
+ {
+  "job": "mobile",
+  "cv": "cv_junior",
+  "label": 0
+ },
+ {
+  "job": "ml",
+  "cv": "data_senior",
+  "label": 1
+ },
+ {
+  "job": "nlp",
+  "cv": "data_senior",
+  "label": 0
+ },
+ {
+  "job": "cv",
+  "cv": "data_senior",
+  "label": 0
+ },
+ {
+  "job": "data",
+  "cv": "data_senior",
+  "label": 2
+ },
+ {
+  "job": "backend",
+  "cv": "data_senior",
+  "label": 0
+ },
+ {
+  "job": "frontend",
+  "cv": "data_senior",
+  "label": 0
+ },
+ {
+  "job": "devops",
+  "cv": "data_senior",
+  "label": 0
+ },
+ {
+  "job": "mobile",
+  "cv": "data_senior",
+  "label": 0
+ },
+ {
+  "job": "ml",
+  "cv": "data_junior",
+  "label": 1
+ },
+ {
+  "job": "nlp",
+  "cv": "data_junior",
+  "label": 0
+ },
+ {
+  "job": "cv",
+  "cv": "data_junior",
+  "label": 0
+ },
+ {
+  "job": "data",
+  "cv": "data_junior",
+  "label": 2
+ },
+ {
+  "job": "backend",
+  "cv": "data_junior",
+  "label": 0
+ },
+ {
+  "job": "frontend",
+  "cv": "data_junior",
+  "label": 0
+ },
+ {
+  "job": "devops",
+  "cv": "data_junior",
+  "label": 0
+ },
+ {
+  "job": "mobile",
+  "cv": "data_junior",
+  "label": 0
+ },
+ {
+  "job": "ml",
+  "cv": "backend_senior",
+  "label": 0
+ },
+ {
+  "job": "nlp",
+  "cv": "backend_senior",
+  "label": 0
+ },
+ {
+  "job": "cv",
+  "cv": "backend_senior",
+  "label": 0
+ },
+ {
+  "job": "data",
+  "cv": "backend_senior",
+  "label": 0
+ },
+ {
+  "job": "backend",
+  "cv": "backend_senior",
+  "label": 2
+ },
+ {
+  "job": "frontend",
+  "cv": "backend_senior",
+  "label": 1
+ },
+ {
+  "job": "devops",
+  "cv": "backend_senior",
+  "label": 1
+ },
+ {
+  "job": "mobile",
+  "cv": "backend_senior",
+  "label": 0
+ },
+ {
+  "job": "ml",
+  "cv": "backend_junior",
+  "label": 0
+ },
+ {
+  "job": "nlp",
+  "cv": "backend_junior",
+  "label": 0
+ },
+ {
+  "job": "cv",
+  "cv": "backend_junior",
+  "label": 0
+ },
+ {
+  "job": "data",
+  "cv": "backend_junior",
+  "label": 0
+ },
+ {
+  "job": "backend",
+  "cv": "backend_junior",
+  "label": 2
+ },
+ {
+  "job": "frontend",
+  "cv": "backend_junior",
+  "label": 1
+ },
+ {
+  "job": "devops",
+  "cv": "backend_junior",
+  "label": 1
+ },
+ {
+  "job": "mobile",
+  "cv": "backend_junior",
+  "label": 0
+ },
+ {
+  "job": "ml",
+  "cv": "frontend_senior",
+  "label": 0
+ },
+ {
+  "job": "nlp",
+  "cv": "frontend_senior",
+  "label": 0
+ },
+ {
+  "job": "cv",
+  "cv": "frontend_senior",
+  "label": 0
+ },
+ {
+  "job": "data",
+  "cv": "frontend_senior",
+  "label": 0
+ },
+ {
+  "job": "backend",
+  "cv": "frontend_senior",
+  "label": 1
+ },
+ {
+  "job": "frontend",
+  "cv": "frontend_senior",
+  "label": 2
+ },
+ {
+  "job": "devops",
+  "cv": "frontend_senior",
+  "label": 0
+ },
+ {
+  "job": "mobile",
+  "cv": "frontend_senior",
+  "label": 1
+ },
+ {
+  "job": "ml",
+  "cv": "frontend_junior",
+  "label": 0
+ },
+ {
+  "job": "nlp",
+  "cv": "frontend_junior",
+  "label": 0
+ },
+ {
+  "job": "cv",
+  "cv": "frontend_junior",
+  "label": 0
+ },
+ {
+  "job": "data",
+  "cv": "frontend_junior",
+  "label": 0
+ },
+ {
+  "job": "backend",
+  "cv": "frontend_junior",
+  "label": 1
+ },
+ {
+  "job": "frontend",
+  "cv": "frontend_junior",
+  "label": 2
+ },
+ {
+  "job": "devops",
+  "cv": "frontend_junior",
+  "label": 0
+ },
+ {
+  "job": "mobile",
+  "cv": "frontend_junior",
+  "label": 1
+ },
+ {
+  "job": "ml",
+  "cv": "devops_senior",
+  "label": 0
+ },
+ {
+  "job": "nlp",
+  "cv": "devops_senior",
+  "label": 0
+ },
+ {
+  "job": "cv",
+  "cv": "devops_senior",
+  "label": 0
+ },
+ {
+  "job": "data",
+  "cv": "devops_senior",
+  "label": 0
+ },
+ {
+  "job": "backend",
+  "cv": "devops_senior",
+  "label": 1
+ },
+ {
+  "job": "frontend",
+  "cv": "devops_senior",
+  "label": 0
+ },
+ {
+  "job": "devops",
+  "cv": "devops_senior",
+  "label": 2
+ },
+ {
+  "job": "mobile",
+  "cv": "devops_senior",
+  "label": 0
+ },
+ {
+  "job": "ml",
+  "cv": "devops_junior",
+  "label": 0
+ },
+ {
+  "job": "nlp",
+  "cv": "devops_junior",
+  "label": 0
+ },
+ {
+  "job": "cv",
+  "cv": "devops_junior",
+  "label": 0
+ },
+ {
+  "job": "data",
+  "cv": "devops_junior",
+  "label": 0
+ },
+ {
+  "job": "backend",
+  "cv": "devops_junior",
+  "label": 1
+ },
+ {
+  "job": "frontend",
+  "cv": "devops_junior",
+  "label": 0
+ },
+ {
+  "job": "devops",
+  "cv": "devops_junior",
+  "label": 2
+ },
+ {
+  "job": "mobile",
+  "cv": "devops_junior",
+  "label": 0
+ },
+ {
+  "job": "ml",
+  "cv": "mobile_senior",
+  "label": 0
+ },
+ {
+  "job": "nlp",
+  "cv": "mobile_senior",
+  "label": 0
+ },
+ {
+  "job": "cv",
+  "cv": "mobile_senior",
+  "label": 0
+ },
+ {
+  "job": "data",
+  "cv": "mobile_senior",
+  "label": 0
+ },
+ {
+  "job": "backend",
+  "cv": "mobile_senior",
+  "label": 0
+ },
+ {
+  "job": "frontend",
+  "cv": "mobile_senior",
+  "label": 1
+ },
+ {
+  "job": "devops",
+  "cv": "mobile_senior",
+  "label": 0
+ },
+ {
+  "job": "mobile",
+  "cv": "mobile_senior",
+  "label": 2
+ },
+ {
+  "job": "ml",
+  "cv": "mobile_junior",
+  "label": 0
+ },
+ {
+  "job": "nlp",
+  "cv": "mobile_junior",
+  "label": 0
+ },
+ {
+  "job": "cv",
+  "cv": "mobile_junior",
+  "label": 0
+ },
+ {
+  "job": "data",
+  "cv": "mobile_junior",
+  "label": 0
+ },
+ {
+  "job": "backend",
+  "cv": "mobile_junior",
+  "label": 0
+ },
+ {
+  "job": "frontend",
+  "cv": "mobile_junior",
+  "label": 1
+ },
+ {
+  "job": "devops",
+  "cv": "mobile_junior",
+  "label": 0
+ },
+ {
+  "job": "mobile",
+  "cv": "mobile_junior",
+  "label": 2
+ }
+]

@@ -1,0 +1,7 @@
+Hana Sato
+iOS Engineer
+Experience
+iOS Engineer, FitTrack (Aug 2019 - Present)
+- Built SwiftUI and UIKit features in Swift for an app with 1M users
+- Integrated REST APIs and wrote XCTest unit tests in Xcode
+Skills: Swift, SwiftUI, iOS, Kotlin

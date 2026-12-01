@@ -1,0 +1,10 @@
+Mina Park
+Graduate ML engineer
+Experience
+ML Intern, Fintra (Jun 2024 - Dec 2024)
+- Trained scikit-learn and PyTorch classifiers for fraud detection, evaluated with cross-validation
+- Wrote SQL and pandas feature pipelines
+Projects
+- Deployed a churn model with Flask and Docker
+Education
+B.Sc. Data Science (2021 - 2025)

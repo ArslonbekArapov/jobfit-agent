@@ -1,0 +1,7 @@
+Lucas Oliveira
+Junior DevOps engineer
+Experience
+DevOps Intern, HostIt (Jul 2023 - Jun 2024)
+- Wrote Bash scripts and Dockerfiles; maintained Jenkins pipelines
+- Managed Linux servers on Azure
+Skills: Linux, Docker, Bash, Azure, Git

@@ -1,0 +1,8 @@
+Grace Liu
+Data Analyst
+Experience
+Senior Data Analyst, Meridian Bank (May 2019 - Present)
+- Built Tableau and Power BI dashboards used by 200 managers
+- Ran A/B testing and hypothesis testing for pricing experiments
+- Wrote advanced SQL in Snowflake and modelled data with dbt
+Skills: SQL, Excel, Python, pandas, statistics, data visualization

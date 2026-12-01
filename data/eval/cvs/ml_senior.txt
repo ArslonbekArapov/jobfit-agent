@@ -1,0 +1,10 @@
+Daniel Reyes
+Machine Learning Engineer
+Experience
+ML Engineer, ShopFlow (Jan 2021 - Present)
+- Built gradient boosting (XGBoost) demand forecasts that cut stock-outs 12%
+- Served ranking models behind a FastAPI REST API in Docker on AWS
+- Set up MLflow experiment tracking and cross-validation reports for every model
+Skills: Python, scikit-learn, PyTorch, pandas, SQL, Docker, AWS, MLflow
+Education
+M.Sc. Computer Science (2018 - 2020)

@@ -1,0 +1,8 @@
+Priya Nair
+NLP Engineer
+Experience
+NLP Engineer, DocuMind (Mar 2021 - Present)
+- Built a retrieval-augmented generation assistant over 2M support documents using embeddings and Qdrant
+- Fine-tuned LLMs with LoRA using Hugging Face and PyTorch; built an LLM evaluation harness
+- Designed prompt engineering guidelines and tool-use AI agents served with FastAPI
+Skills: Python, PyTorch, Hugging Face, NLP, FAISS, LLM, prompt engineering

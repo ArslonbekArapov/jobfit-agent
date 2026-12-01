@@ -1,0 +1,8 @@
+Marta Kowalska
+Platform Engineer
+Experience
+SRE, StreamCo (Feb 2018 - Present)
+- Operated 40 Kubernetes clusters on AWS and GCP, provisioned with Terraform
+- Built CI/CD with GitHub Actions and Jenkins; Docker image hardening
+- Ran Prometheus and Grafana monitoring; on-call for Linux fleet
+Skills: Kubernetes, Docker, Terraform, AWS, Bash, Python, Go (Golang)

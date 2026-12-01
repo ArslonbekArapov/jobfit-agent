@@ -1,0 +1,12 @@
+Computer Vision Engineer
+Company: Orbit Robotics
+What you'll do
+- Develop object detection and image segmentation models for warehouse robots
+- Optimise models for edge inference with ONNX / TensorRT
+Requirements
+- 3+ years of experience in computer vision
+- Python and C++
+- PyTorch, OpenCV
+- Deep learning fundamentals
+Nice to have
+- Docker, Linux, ROS experience

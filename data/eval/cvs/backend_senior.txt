@@ -1,0 +1,8 @@
+Sofia Rossi
+Backend Engineer
+Experience
+Senior Backend Engineer, PayRail (Jan 2018 - Present)
+- Designed Java Spring Boot microservices processing 3M transactions a day
+- Used PostgreSQL, Redis and Kafka; deployed on Kubernetes in AWS
+- Led system design reviews for distributed systems; JUnit test coverage above 85%
+Skills: Java, Spring Boot, REST APIs, SQL, Kafka, Redis

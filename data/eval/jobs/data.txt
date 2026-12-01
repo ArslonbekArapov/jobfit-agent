@@ -1,0 +1,12 @@
+Data Analyst
+Company: Harbor Insurance
+Responsibilities
+- Build dashboards in Tableau or Power BI for business teams
+- Run A/B testing analysis and report findings
+Requirements
+- 2+ years of experience in data analysis
+- Advanced SQL and Excel
+- Python with pandas, data visualization
+- Statistics and hypothesis testing
+Nice to have
+- dbt, BigQuery or Snowflake

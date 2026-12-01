@@ -1,0 +1,12 @@
+DevOps / Platform Engineer
+Company: Cloudhaven
+What you'll do
+- Run our Kubernetes clusters and CI/CD pipelines
+Requirements
+- 3+ years of experience in DevOps or SRE roles
+- Kubernetes, Docker, Terraform
+- AWS or GCP
+- Linux and Bash scripting
+- Monitoring with Prometheus and Grafana
+Nice to have
+- Python or Go (Golang) scripting, GitHub Actions

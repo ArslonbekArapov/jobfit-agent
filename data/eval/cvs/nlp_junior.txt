@@ -1,0 +1,7 @@
+Tomás Silva
+Junior NLP developer
+Experience
+Research Assistant, University NLP Lab (Sep 2023 - Aug 2025)
+- Trained BERT text classification models with Hugging Face transformers for sentiment analysis
+- Built a small RAG demo with sentence-transformers embeddings and FAISS
+Skills: Python, PyTorch, natural language processing, prompt engineering

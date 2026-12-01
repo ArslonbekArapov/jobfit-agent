@@ -1,0 +1,7 @@
+Ahmed Karim
+Junior web developer
+Experience
+Web Developer Intern, AgencyOne (Jan 2024 - Dec 2024)
+- Built landing pages with HTML, CSS and JavaScript
+- Converted a jQuery site to Vue.js
+Skills: JavaScript, HTML, CSS, Vue

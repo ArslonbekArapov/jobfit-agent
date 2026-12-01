@@ -1,0 +1,8 @@
+Kenji Watanabe
+Computer Vision Engineer
+Experience
+CV Engineer, AutoSense (Apr 2019 - Present)
+- Developed object detection and image segmentation models in PyTorch for autonomous forklifts
+- Optimised inference with ONNX and TensorRT in C++ on Linux edge devices
+- Built OpenCV preprocessing pipelines and Docker-based training jobs
+Skills: Python, C++, PyTorch, OpenCV, deep learning

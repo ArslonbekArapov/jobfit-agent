@@ -1,0 +1,7 @@
+Ivan Petrov
+Junior backend developer
+Experience
+Backend Developer, ShopLocal (Mar 2023 - Present)
+- Built REST APIs in Node.js with Express and MongoDB
+- Wrote unit tests and maintained PostgreSQL schemas
+Skills: JavaScript, Node.js, SQL, Git

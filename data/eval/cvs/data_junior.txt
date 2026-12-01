@@ -1,0 +1,7 @@
+Omar Haddad
+Junior analyst
+Experience
+Business Analyst Intern, RetailCo (Jun 2023 - May 2024)
+- Cleaned sales data in Excel and SQL and presented weekly reports
+- Built charts with matplotlib and pandas
+Skills: Excel, SQL, Python, statistics

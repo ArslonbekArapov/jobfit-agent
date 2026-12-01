@@ -1,0 +1,7 @@
+Chloe Martin
+Frontend Engineer
+Experience
+Frontend Engineer, Brightweb (Jun 2019 - Present)
+- Built a React and TypeScript design system with Tailwind and Next.js
+- Introduced Jest unit testing and GraphQL data fetching
+Skills: JavaScript, TypeScript, React, HTML, CSS

@@ -1,0 +1,92 @@
+{
+  "dataset": {
+    "jobs": 8,
+    "cvs": 16,
+    "pairs": 128
+  },
+  "skill_extraction": {
+    "precision": 0.92,
+    "recall": 1.0,
+    "f1": 0.958,
+    "required_vs_preferred_accuracy": 0.988,
+    "per_job_errors": {
+      "backend": {
+        "missed": [],
+        "extra": [
+          "docker"
+        ]
+      },
+      "cv": {
+        "missed": [],
+        "extra": []
+      },
+      "data": {
+        "missed": [],
+        "extra": []
+      },
+      "devops": {
+        "missed": [],
+        "extra": [
+          "git"
+        ]
+      },
+      "frontend": {
+        "missed": [],
+        "extra": []
+      },
+      "ml": {
+        "missed": [],
+        "extra": [
+          "deep learning",
+          "time series"
+        ]
+      },
+      "mobile": {
+        "missed": [],
+        "extra": []
+      },
+      "nlp": {
+        "missed": [],
+        "extra": [
+          "deep learning",
+          "machine learning",
+          "rest api"
+        ]
+      }
+    }
+  },
+  "ranking": {
+    "jobfit_score (default weights)": {
+      "ndcg@3": 0.904,
+      "top1_accuracy": 0.938,
+      "auc_same_vs_unrelated": 0.992
+    },
+    "baseline: tf-idf similarity only": {
+      "ndcg@3": 0.946,
+      "top1_accuracy": 1.0,
+      "auc_same_vs_unrelated": 1.0
+    },
+    "baseline: required-skill coverage only": {
+      "ndcg@3": 0.925,
+      "top1_accuracy": 0.938,
+      "auc_same_vs_unrelated": 0.979
+    },
+    "logistic regression (leave-one-job-out)": {
+      "ndcg@3": 0.866,
+      "top1_accuracy": 0.938,
+      "auc_same_vs_unrelated": 0.984
+    }
+  },
+  "learned_coefficients": {
+    "required_coverage": 3.78,
+    "preferred_coverage": 1.35,
+    "text_similarity": 2.01,
+    "experience_match": -0.58
+  },
+  "mean_score_by_label": {
+    "0": 0.179,
+    "1": 0.275,
+    "2": 0.694
+  },
+  "ms_per_pair": 1.75
+}

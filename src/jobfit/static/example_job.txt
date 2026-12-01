@@ -1,0 +1,27 @@
+Junior Machine Learning Engineer (Remote)
+Company: Northwind Analytics
+
+About the role
+We are a remote-first team building ML features for e-commerce clients across Europe.
+
+What you'll do
+- Train and evaluate machine learning models for product search and recommendations
+- Build REST APIs with FastAPI to serve models in production
+- Package services with Docker and ship them with GitHub Actions
+- Track experiments with MLflow and monitor model quality
+
+Requirements
+- 1+ years of experience with Python (internships and serious projects count)
+- Solid knowledge of scikit-learn and PyTorch
+- Experience with SQL and pandas
+- Understanding of model evaluation and cross-validation
+- Git and unit testing (pytest)
+- Fluent English communication skills
+
+Nice to have
+- Experience with Hugging Face transformers or NLP
+- AWS or GCP
+- Kubernetes
+
+Benefits
+- Fully remote, flexible hours, learning budget

@@ -1,0 +1,12 @@
+Machine Learning Engineer
+Company: Kestrel Retail AI
+What you'll do
+- Build and ship demand-forecasting and ranking models
+- Own the training pipeline from data to deployment
+Requirements
+- 2+ years of experience in machine learning engineering
+- Python, scikit-learn, PyTorch, pandas, SQL
+- Model deployment with Docker and a REST API (FastAPI or Flask)
+- Strong grasp of model evaluation and cross-validation
+Nice to have
+- MLflow, AWS SageMaker, XGBoost

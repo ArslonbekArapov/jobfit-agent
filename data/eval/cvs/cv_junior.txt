@@ -1,0 +1,7 @@
+Lea Brandt
+Computer vision graduate
+Experience
+Intern, MedImage (Feb 2024 - Jan 2025)
+- Trained image classification CNNs in TensorFlow/Keras for X-ray screening
+- Used OpenCV for image augmentation
+Skills: Python, OpenCV, TensorFlow, neural networks

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JobFit Agent</title>
+<style>
+  :root { --fg:#1d2433; --muted:#5b6475; --line:#d9dee7; --accent:#2f5bd3; --ok:#1f7a4d; --warn:#a15c00; --bad:#b3261e; }
+  * { box-sizing: border-box; }
+  body { font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--fg); margin: 0; background: #f6f7f9; }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px; }
+  h1 { font-size: 22px; margin: 0 0 4px; } p.sub { color: var(--muted); margin: 0 0 20px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  textarea { width: 100%; height: 260px; padding: 10px; border: 1px solid var(--line); border-radius: 8px; font: 13px/1.4 ui-monospace, monospace; }
+  label { font-weight: 600; display: block; margin-bottom: 6px; }
+  .row { display: flex; gap: 12px; align-items: center; margin: 14px 0 24px; }
+  button { background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 10px 18px; font-weight: 600; cursor: pointer; }
+  button:disabled { opacity: .6; cursor: wait; }
+  select { padding: 8px; border-radius: 8px; border: 1px solid var(--line); }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; margin-bottom: 16px; }
+  .score { font-size: 40px; font-weight: 700; } .verdict { font-size: 18px; margin-left: 10px; }
+  .bar { height: 8px; background: #e8ebf1; border-radius: 4px; overflow: hidden; } .bar > i { display: block; height: 100%; background: var(--accent); }
+  .comp { display: grid; grid-template-columns: 180px 1fr 50px; gap: 10px; align-items: center; margin: 6px 0; font-size: 14px; }
+  .chip { display: inline-block; padding: 2px 9px; margin: 2px; border-radius: 12px; font-size: 13px; border: 1px solid var(--line); }
+  .ok { color: var(--ok); border-color: #b9dcc9; } .warn { color: var(--warn); border-color: #ecd1a6; } .bad { color: var(--bad); border-color: #efc0bc; }
+  pre { white-space: pre-wrap; font: 14px/1.5 system-ui, sans-serif; margin: 0; }
+  ol.trace { font-size: 13px; color: var(--muted); padding-left: 20px; }
+  .error { color: var(--bad); font-weight: 600; }
+  @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>JobFit Agent</h1>
+  <p class="sub">Paste a job posting and a CV. The agent scores the fit, explains the gaps and drafts grounded application material.</p>
+  <div class="grid">
+    <div><label for="job">Job posting</label><textarea id="job" placeholder="Paste the job posting..."></textarea></div>
+    <div><label for="cv">CV / resume</label><textarea id="cv" placeholder="Paste your CV as plain text..."></textarea></div>
+  </div>
+  <div class="row">
+    <button id="go">Analyse</button>
+    <button id="example" type="button" style="background:#fff;color:var(--accent);border:1px solid var(--accent)">Load example</button>
+    <select id="mode"><option value="auto">Auto (Claude if configured)</option><option value="offline">Offline only</option><option value="claude">Claude</option></select>
+    <span id="status"></span>
+  </div>
+  <div id="out"></div>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const chips = (items, cls) => items.map((s) => `<span class="chip ${cls}">${esc(s)}</span>`).join("");
+const skillRow = (group) => {
+  const related = Object.entries(group.related).map(([a, b]) => `${a} (have ${b})`);
+  return (chips(group.matched, "ok") + chips(related, "warn") + chips(group.missing, "bad")) || "<em>none listed</em>";
+};
+
+async function loadExample() {
+  const ex = await (await fetch("/example")).json();
+  $("job").value = ex.job_text; $("cv").value = ex.cv_text;
+}
+$("example").onclick = loadExample;
+// Open /#demo to load the example and run it straight away (used for screenshots).
+if (location.hash === "#demo") loadExample().then(() => $("go").click());
+
+$("go").onclick = async () => {
+  $("go").disabled = true; $("status").textContent = "Working..."; $("out").innerHTML = "";
+  try {
+    const res = await fetch("/analyze", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ job_text: $("job").value, cv_text: $("cv").value, mode: $("mode").value }) });
+    const data = await res.json();
+    if (!res.ok) throw new Error(typeof data.detail === "string" ? data.detail : JSON.stringify(data.detail));
+    render(data); $("status").textContent = `Done (${data.mode}${data.model ? ", " + data.model : ""})`;
+  } catch (e) {
+    $("out").innerHTML = `<p class="error">${esc(e.message)}</p>`; $("status").textContent = "";
+  } finally { $("go").disabled = false; }
+};
+
+function render(r) {
+  const f = r.fit;
+  const comps = Object.entries(f.components).map(([k, v]) =>
+    `<div class="comp"><span>${esc(k.replace(/_/g, " "))}</span><div class="bar"><i style="width:${Math.round(v*100)}%"></i></div><span>${Math.round(v*100)}%</span></div>`).join("");
+  const gaps = r.gaps.map((g) => `<li><b>${esc(g.skill)}</b> <span class="chip warn">${esc(g.importance)}</span> ${esc(g.hint)}</li>`).join("");
+  const bullets = r.tailored_bullets.map((b) => `<li>${esc(b.bullet)}</li>`).join("");
+  const trace = r.trace.map((t) => `<li>${esc(t.tool || "decision")}: ${esc(t.reason)}${t.ok ? "" : " (error)"}</li>`).join("");
+  const warns = r.warnings.map((w) => `<p class="error">${esc(w)}</p>`).join("");
+  $("out").innerHTML = `
+    ${warns}
+    <div class="card"><span class="score">${f.score_percent}%</span><span class="verdict">${esc(f.verdict)}</span>
+      <p>${esc(r.summary)}</p>${comps}</div>
+    <div class="card"><label>Required skills <small>(green = have, amber = related skill, red = missing)</small></label>${skillRow(f.required_skills)}
+      <label style="margin-top:10px">Nice to have</label>${skillRow(f.preferred_skills)}</div>
+    <div class="card"><label>Gaps and what to do</label><ul>${gaps || "<li>No gaps found.</li>"}</ul></div>
+    ${bullets ? `<div class="card"><label>Most relevant CV bullets</label><ol>${bullets}</ol></div>` : ""}
+    ${r.cover_letter ? `<div class="card"><label>Cover letter draft</label><pre>${esc(r.cover_letter)}</pre></div>` : ""}
+    <div class="card"><label>Agent trace</label><ol class="trace">${trace}</ol></div>`;
+}
+</script>
+</body>
+</html>

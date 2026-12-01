@@ -1,0 +1,11 @@
+Backend Engineer (Java)
+Company: Ledgerline Payments
+What you'll do
+- Design microservices for our payments platform
+Requirements
+- 3+ years of experience building backend systems
+- Java and Spring Boot
+- PostgreSQL, Redis, Kafka
+- REST API design, unit testing with JUnit
+Nice to have
+- Kubernetes, AWS, system design experience with distributed systems

@@ -1,0 +1,12 @@
+NLP / LLM Engineer
+Company: Lexa Labs
+Responsibilities
+- Build retrieval-augmented generation (RAG) features over customer documents
+- Evaluate and fine-tune large language models
+Requirements
+- 2+ years of experience with natural language processing
+- Python, PyTorch, Hugging Face transformers
+- Embeddings and vector databases (FAISS, Qdrant or pgvector)
+- Prompt engineering and LLM evaluation
+Nice to have
+- LoRA fine-tuning, AI agents with tool use, FastAPI
